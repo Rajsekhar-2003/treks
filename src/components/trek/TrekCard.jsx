@@ -9,7 +9,7 @@ export default function TrekCard({ trek: t }) {
         {t.featured_image
           ? <img src={t.featured_image} alt={`${t.title} trek in ${t.destination}`} width="640" height="480" loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
           : <div className="grid h-full place-items-center bg-gradient-to-br from-forest-50 to-sand-100 text-forest-300"><Mountain size={40} /></div>}
-        {t.categories?.name && <span className="absolute left-3 top-3 rounded-full bg-white/95 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-forest-800 shadow-sm ring-1 ring-black/5">{t.categories.name.replace('Upcoming ', '')}</span>}
+        {t.categories?.name && <span className="absolute left-3 top-3 rounded-full px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-white shadow-sm border border-white/25 bg-[rgba(22,75,58,0.45)] backdrop-blur-md">{t.categories.name.replace('Upcoming ', '')}</span>}
       </div>
       <div className="flex flex-1 flex-col p-5">
         <h3 className="text-lg font-bold leading-snug text-forest-950 transition-colors group-hover:text-forest-700">{t.title}</h3>
@@ -24,7 +24,7 @@ export default function TrekCard({ trek: t }) {
             {t.original_price > price && <span className="mr-2 text-sm text-stone-400 line-through">{inr(t.original_price)}</span>}
             <span className="text-xl font-bold text-forest-800">{inr(price)}</span><span className="text-xs text-stone-500"> /person</span>
           </div>
-          <span className={`rounded-full px-2.5 py-1 text-xs font-semibold ${t.available_seats > 0 ? 'bg-forest-50 text-forest-700' : 'bg-red-50 text-red-600'}`}>{t.available_seats > 0 ? `${t.available_seats} seats left` : 'Sold out'}</span>
+          <span className={`rounded-full px-2.5 py-1 text-xs font-semibold ring-1 ${t.available_seats > 0 ? 'bg-forest-50 text-forest-700 ring-forest-100' : 'bg-red-50 text-red-600 ring-red-100'}`}>{t.available_seats > 0 ? `${t.available_seats} seats left` : 'Sold out'}</span>
         </div>
       </div>
     </Link>

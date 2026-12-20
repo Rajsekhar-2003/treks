@@ -10,7 +10,7 @@
 @layer components {
   .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold transition duration-200 disabled:opacity-50 disabled:pointer-events-none; }
   .btn-primary { @apply btn bg-forest-700 text-white shadow-sm hover:bg-forest-800 hover:shadow; }
-  .btn-accent { @apply btn bg-accent-500 text-white shadow-sm hover:bg-accent-600; }
+  .btn-accent { @apply btn bg-accent-400 text-forest-950 shadow-sm hover:bg-accent-300 hover:shadow; }
   .btn-light { @apply btn bg-white text-forest-800 shadow-sm hover:bg-sand-50; }
   .btn-ghost { @apply btn border border-stone-300 bg-white text-charcoal hover:border-forest-200 hover:bg-forest-50; }
   .btn-danger { @apply btn bg-red-600 text-white hover:bg-red-700; }
@@ -20,5 +20,21 @@
   .wrap { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
   .surface { @apply rounded-xl bg-white ring-1 ring-stone-200/80 shadow-sm; }
   .eyebrow { @apply text-sm font-semibold uppercase tracking-[0.18em] text-accent-300; }
+  .glass-card {
+    background: rgba(22, 75, 58, 0.45);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 10px 30px rgba(6, 24, 18, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+  }
+  .glass-card-soft {
+    background: rgba(22, 75, 58, 0.32);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 8px 24px rgba(6, 24, 18, 0.18);
+    border-radius: 16px;
+  }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
